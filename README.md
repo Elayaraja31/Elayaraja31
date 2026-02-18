@@ -9,7 +9,7 @@
 
 ## 💫 About Me
 
-🎓 BE Student (2023–2026)  
+🎓 BE Student (2022–2026)  
 💻 Passionate about Web Development & AI  
 🚀 Building real-world projects to improve problem-solving  
 🌱 Currently learning Advanced Python & AI  
